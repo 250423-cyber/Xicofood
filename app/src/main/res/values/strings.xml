@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">XicoFud</string>
+    <string name="slogan">Tu comida local favorita, al instante</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="nombre_completo">Nombre completo</string>
+    <string name="telefono">Teléfono</string>
+    <string name="direccion">Dirección</string>
+    <string name="selecciona_tu_rol">Selecciona tu Rol</string>
+    <string name="rol_cliente">Cliente</string>
+    <string name="rol_vendedor">Vendedor / Restaurante</string>
+    <string name="rol_repartidor">Repartidor</string>
+    <string name="no_tienes_cuenta">¿No tienes cuenta? Regístrate aquí</string>
+    <string name="ya_tienes_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="cerrar_sesion">Cerrar Sesión</string>
+    <string name="crear_cuenta">Crear Cuenta</string>
+</resources>

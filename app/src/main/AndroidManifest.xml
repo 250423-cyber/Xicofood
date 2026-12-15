@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_xicofud_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_xicofud_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.XicoFood">
+
+        <!-- Splash Activity (Punto de Entrada) -->
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.XicoFood">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Autenticación -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Flujo Vendedor -->
+        <activity
+            android:name=".ui.vendedor.RegistrarNegocioActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pantallas Principales Multi-Rol -->
+        <activity
+            android:name=".ui.cliente.ClienteMainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.vendedor.VendedorMainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.repartidor.RepartidorMainActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

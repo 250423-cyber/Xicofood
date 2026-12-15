@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/tvNombreItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Platillo X"
+        android:textColor="@color/xicote_black"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMinus"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:padding="0dp"
+        android:text="-"
+        android:textColor="@color/xicote_black"
+        app:strokeColor="@color/xicote_yellow" />
+
+    <TextView
+        android:id="@+id/tvCantidad"
+        android:layout_width="32dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="@color/xicote_black"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPlus"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:padding="0dp"
+        android:text="+"
+        android:textColor="@color/xicote_black"
+        app:backgroundTint="@color/xicote_yellow" />
+
+    <TextView
+        android:id="@+id/tvSubtotal"
+        android:layout_width="64dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:text="$0.00"
+        android:textColor="@color/xicote_black"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+</LinearLayout>
